@@ -1,6 +1,6 @@
 # Daily SEO Report
 
-Audit run: 2026-11-27 22:25 UTC
+Audit run: 2026-11-28 21:27 UTC
 
 ## Status
 
